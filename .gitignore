@@ -1,0 +1,23 @@
+# CLion / CMake
+.idea/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+install_manifest.txt
+
+# 编译产物
+*.exe
+*.dll
+*.a
+*.lib
+*.obj
+*.o
+
+# Qt 生成文件
+*.moc
+ui_*.h
+qrc_*.cpp
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
